@@ -1,0 +1,333 @@
+{
+  "suites": [
+    {
+      "name": "01_digital_contract",
+      "left": "01_digital_contract_left.pdf",
+      "right": "01_digital_contract_right.pdf",
+      "edits": [
+        {
+          "name": "p1_header_id",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.6891,
+            "y": 0.0238,
+            "w": 0.2521,
+            "h": 0.0285
+          },
+          "major": false
+        },
+        {
+          "name": "p1_sign_date",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.0672,
+            "y": 0.1805,
+            "w": 0.3361,
+            "h": 0.0261
+          },
+          "major": false
+        },
+        {
+          "name": "p1_paragraph_rewrite",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.0672,
+            "y": 0.266,
+            "w": 0.8487,
+            "h": 0.1675
+          },
+          "major": true
+        },
+        {
+          "name": "p1_schedule_date",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.521,
+            "y": 0.5772,
+            "w": 0.1765,
+            "h": 0.0333
+          },
+          "major": false
+        },
+        {
+          "name": "p1_added_notice_box",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.0639,
+            "y": 0.7815,
+            "w": 0.8723,
+            "h": 0.0938
+          },
+          "major": true
+        },
+        {
+          "name": "p2_quote_row2",
+          "pageIndex": 1,
+          "box": {
+            "x": 0.5378,
+            "y": 0.209,
+            "w": 0.395,
+            "h": 0.0333
+          },
+          "major": true
+        },
+        {
+          "name": "p2_quote_row3",
+          "pageIndex": 1,
+          "box": {
+            "x": 0.6303,
+            "y": 0.2423,
+            "w": 0.3025,
+            "h": 0.0333
+          },
+          "major": true
+        },
+        {
+          "name": "p2_quote_total",
+          "pageIndex": 1,
+          "box": {
+            "x": 0.7815,
+            "y": 0.342,
+            "w": 0.1513,
+            "h": 0.0333
+          },
+          "major": true
+        },
+        {
+          "name": "p2_payment_term2",
+          "pageIndex": 1,
+          "box": {
+            "x": 0.0672,
+            "y": 0.4751,
+            "w": 0.7059,
+            "h": 0.0285
+          },
+          "major": true
+        },
+        {
+          "name": "p2_validity_note",
+          "pageIndex": 1,
+          "box": {
+            "x": 0.0672,
+            "y": 0.5748,
+            "w": 0.7227,
+            "h": 0.0285
+          },
+          "major": true
+        },
+        {
+          "name": "p3_contact_name",
+          "pageIndex": 2,
+          "box": {
+            "x": 0.2185,
+            "y": 0.2542,
+            "w": 0.1849,
+            "h": 0.0285
+          },
+          "major": false
+        },
+        {
+          "name": "p3_company_stamp",
+          "pageIndex": 2,
+          "box": {
+            "x": 0.2655,
+            "y": 0.4846,
+            "w": 0.1748,
+            "h": 0.1235
+          },
+          "major": true
+        },
+        {
+          "name": "p3_version_tag",
+          "pageIndex": 2,
+          "box": {
+            "x": 0.0672,
+            "y": 0.6817,
+            "w": 0.1345,
+            "h": 0.0285
+          },
+          "major": false
+        }
+      ],
+      "expectMinTop10": 10,
+      "expectExactPageCounts": [
+        3,
+        3
+      ]
+    },
+    {
+      "name": "02_scanned_skew",
+      "left": "02_scanned_skew_left.pdf",
+      "right": "02_scanned_skew_right.pdf",
+      "edits": [
+        {
+          "name": "p1_table_a02_result",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.7227,
+            "y": 0.2922,
+            "w": 0.2101,
+            "h": 0.0333
+          },
+          "major": true
+        },
+        {
+          "name": "p1_defect_note_line",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.0672,
+            "y": 0.4727,
+            "w": 0.6555,
+            "h": 0.0309
+          },
+          "major": true
+        },
+        {
+          "name": "p1_deleted_bullet",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.0672,
+            "y": 0.6366,
+            "w": 0.3697,
+            "h": 0.0285
+          },
+          "major": true
+        },
+        {
+          "name": "p1_added_stamp",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.7193,
+            "y": 0.7577,
+            "w": 0.1748,
+            "h": 0.1235
+          },
+          "major": true
+        },
+        {
+          "name": "p2_maintenance_fee_pct",
+          "pageIndex": 1,
+          "box": {
+            "x": 0.4538,
+            "y": 0.2114,
+            "w": 0.1008,
+            "h": 0.0309
+          },
+          "major": true
+        }
+      ],
+      "expectedAngleDeg": 1.8,
+      "maxFalsePositives": 2,
+      "expectExactPageCounts": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "03_digital_vs_scanned",
+      "left": "03_digital_vs_scanned_left.pdf",
+      "right": "03_digital_vs_scanned_right.pdf",
+      "edits": [
+        {
+          "name": "p1_total_boxes",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.0672,
+            "y": 0.1734,
+            "w": 0.437,
+            "h": 0.0285
+          },
+          "major": true
+        },
+        {
+          "name": "p1_signature_text",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.1092,
+            "y": 0.7031,
+            "w": 0.4286,
+            "h": 0.0689
+          },
+          "major": true
+        },
+        {
+          "name": "p1_received_stamp",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.7025,
+            "y": 0.6508,
+            "w": 0.1748,
+            "h": 0.1235
+          },
+          "major": true
+        }
+      ],
+      "expectedAngleDeg": -1.2,
+      "maxFalsePositives": 2,
+      "expectExactPageCounts": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "04_color_tint",
+      "left": "04_color_tint_left.pdf",
+      "right": "04_color_tint_right.pdf",
+      "edits": [
+        {
+          "name": "p1_gain_value",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.4286,
+            "y": 0.3551,
+            "w": 0.2689,
+            "h": 0.0333
+          },
+          "major": true
+        }
+      ],
+      "maxTotalDiffs": 2,
+      "expectExactPageCounts": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "05_page_mismatch",
+      "left": "05_page_mismatch_left.pdf",
+      "right": "05_page_mismatch_right.pdf",
+      "edits": [
+        {
+          "name": "p1_budget_amount",
+          "pageIndex": 0,
+          "box": {
+            "x": 0.0672,
+            "y": 0.1591,
+            "w": 0.4202,
+            "h": 0.0309
+          },
+          "major": true
+        },
+        {
+          "name": "p3_extra_right_page",
+          "pageIndex": 2,
+          "box": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 1.0,
+            "h": 1.0
+          },
+          "kind": "extra-right",
+          "major": true
+        }
+      ],
+      "expectZeroDiffPages": [
+        1
+      ],
+      "expectExactPageCounts": [
+        2,
+        3
+      ]
+    }
+  ]
+}
